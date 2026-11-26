@@ -29,8 +29,8 @@ Projeto prático desenvolvido durante a mentoria DataDT, utilizando Power BI.
 
 ## 🎓 Formação
 
-- Tecnologia em Ciência de Dados — Gran Faculdade.
-- Mentoria em Análise de Dados — DataDT (em andamento).
+- Tecnologia em Ciência de Dados — Gran Faculdade (2026)
+- Mentoria em Análise de Dados — DataDT (em andamento, atualmente na etapa de SQL).
 
 ## 📬 Contato
 
